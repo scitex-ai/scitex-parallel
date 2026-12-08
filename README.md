@@ -125,7 +125,7 @@ results = run(my_func, [(a, b) for a, b in zip(xs, ys)], n_jobs=4)
 > the umbrella with `pip install scitex[parallel]` to use as
 > `scitex.parallel` (Python) or `scitex parallel ...` (CLI).
 
->Four Freedoms for Research
+>Four Freedoms for Scientific Research
 >
 >0. The freedom to **run** your research anywhere — your machine, your terms.
 >1. The freedom to **study** how every step works — from raw data to final manuscript.
