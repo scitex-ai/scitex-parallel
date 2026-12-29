@@ -39,7 +39,16 @@
 ```python
 from scitex_parallel import run
 
-results = run(my_func, [(x,) for x in items], n_jobs=4)
+def square(value):
+    return value * value
+
+print(run(square, [(2,), (3,)], n_jobs=2))
+```
+
+The example prints this.
+
+```text
+[4, 9]
 ```
 
 ## Demo
